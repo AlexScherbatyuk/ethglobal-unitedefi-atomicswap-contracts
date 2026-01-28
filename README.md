@@ -1,4 +1,6 @@
-# YasoSui - Cross-Chain Atomic Swaps
+# Cross-Chain Atomic Swaps EVM contracts.
+
+Main hackathon repo [here](https://github.com/AlexScherbatyuk/ethglobal-unitedefi-atomic-swap-eth-sui).
 
 A comprehensive cross-chain atomic swap platform enabling secure token exchanges between Ethereum and Sui networks with a modern web interface.
 
@@ -20,16 +22,11 @@ YasoSui is a complete cross-chain swap solution that allows users to securely ex
 
 #### Sui (Move)
 
-- **EscrowFactory**: Sui-side escrow factory
-- **Escrow**: Individual escrow instances with withdrawal/cancellation logic
+- Separate repository [here](https://github.com/AlexScherbatyuk/ethglobal-unitedefi-atomic-swap-eth-sui).
 
 ### Web Application
 
-- **Next.js frontend** with TypeScript and Tailwind CSS
-- **Wallet integration** for both Ethereum and Sui
-- **Real-time order tracking** and swap management
-- **1inch Cross-Chain SDK integration** for seamless swaps
-- **1inch Protocol integration** for optimal routing and liquidity aggregation
+- Separate repository [here](https://github.com/AlexScherbatyuk/ethglobal-unitedefi-atomic-swap-eth-sui).
 
 ## 🛠️ Tech Stack
 

@@ -1,8 +1,0 @@
-[package]
-name = "sui-escrow-factory"
-version = "0.0.1"
-edition = "2024.beta"
-
-[addresses]
-sui_escrow_factory = "0x0" 
-token = "0x0"
